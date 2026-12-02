@@ -100,8 +100,8 @@ Live results matter more than any backtest, so they are published as they come, 
 
 | Since | What | Result so far |
 |---|---|---|
-| 17 Nov 2026 | Paper trading, 5 longs + 5 shorts a day, Rs 1 lakh, real prices and costs | −3.3 % after 5 sessions: a poor start (only 2.3 % of 5-day stretches in the backtest were this bad) |
-| 20 Nov 2026 | Shadow test of the next version against the live model | 1 scored day so far; at least 10 are needed before any conclusion |
+| 17 Nov 2026 | Paper trading, 5 longs + 5 shorts a day, Rs 1 lakh, real prices and costs | −3.2 % after 8 scored sessions (to 30 Nov): below the backtest so far. The ranking holds up (59.1 % of top/bottom 2 % calls right live, 59.2 % in the backtest); a few extreme names caused the losses |
+| 20 Nov 2026 | Shadow test of the next version against the live model | 6 scored days: candidates within +0.004 IC of the live model, too close to call; at least 10 are needed |
 
 ## Forecast proof: fingerprinted before the open, checkable later
 
