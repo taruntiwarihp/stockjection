@@ -25,6 +25,10 @@ Powered by **[evenstocks.com](https://evenstocks.com/?utm_source=github&utm_medi
 it ranks above Microsoft Qlib's DoubleEnsemble, a standard LightGBM, nine pretrained AI forecasting models (Chronos-2,
 TimesFM-3, Moirai-2, Kronos and others) and the classic public factors.
 
+> **Live so far: not yet profitable.** The leaderboard above is research (Jan 2024 – Sep 2025). In live paper trading since
+> 18 Nov 2026 the main book is slightly negative after costs (−0.25 % over 17 scored sessions to 16 Dec 2026), and a long-only
+> test book trails the Nifty 50 (−1.9 % vs +1.5 %). No claim of trading profit is made until the live record supports it.
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/leaderboard_dark.png">
   <img alt="Bar chart: 1-day ranking skill (rank IC) on Indian stocks. Stockjection next version 0.1237, Stockjection live 0.1142, Microsoft Qlib DoubleEnsemble 0.1015, LightGBM 0.0997, low volatility factor 0.0619, short-term reversal 0.0354, random 0.0004, 12-1 month momentum -0.0072." src="assets/leaderboard_light.png">
@@ -100,7 +104,7 @@ Live results matter more than any backtest, so they are published as they come, 
 
 | Since | What | Result so far |
 |---|---|---|
-| 17 Nov 2026 | Paper trading, 5 longs + 5 shorts a day, Rs 1 lakh, real prices and costs | −3.2 % after 8 scored sessions (to 30 Nov): below the backtest so far. The ranking holds up (59.1 % of top/bottom 2 % calls right live, 59.2 % in the backtest); a few extreme names caused the losses |
+| 18 Nov 2026 | Paper trading, 5 longs + 5 shorts a day, Rs 1 lakh, real prices and costs | **−0.25 % (−Rs 252) after 17 scored sessions (to 16 Dec)**: not yet profitable and well below the backtest (+0.346 % a day). 88 of 170 trades won; costs Rs 1,676. 4 sessions not scored (orders written after the open) |
 | 20 Nov 2026 | Shadow test of the next version against the live model | 6 scored days: candidates within +0.004 IC of the live model, too close to call; at least 10 are needed |
 
 ## Forecast proof: fingerprinted before the open, checkable later

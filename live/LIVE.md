@@ -1,6 +1,19 @@
 # Live track record
 
-Updated as results come in, good or bad. Last update: 2 December 2026 (prices to 1 December).
+Updated as results come in, good or bad. Last update: 16 December 2026 (prices to 16 December).
+
+## Update 16 Dec 2026: not yet profitable
+
+| Book | Scored sessions | Net | vs Nifty 50 (same dates) |
+|---|---|---|---|
+| C2 (5 long + 5 short, same day; main book) | 17 (18 Nov – 16 Dec) | **−Rs 252 (−0.25 %)**; 88 of 170 trades won; costs Rs 1,676 | market-neutral: target is above zero |
+| B (5 long, hold 5 sessions; test book) | 21 | −1.91 % | Nifty 50 +1.54 % (17 Nov open – 16 Dec close) |
+| Long/short test book (E219) | 16 (from 25 Nov) | −2.51 % | Nifty 50 +0.03 % |
+
+Not scored (order file written after the open): 17 Nov, 1 Dec, 10 Dec, 15 Dec (the PC was asleep or the forecast was late).
+Reading: the ranking still beats chance, but after costs no book has made money live, and the long-only book did worse than
+simply holding the Nifty. The research leaderboard is not a trading-profit claim.
+
 
 ## Paper trading (simulated money, real prices, real costs)
 
