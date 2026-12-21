@@ -1,6 +1,21 @@
 # Live track record
 
-Updated as results come in, good or bad. Last update: 16 December 2026 (prices to 16 December).
+Updated as results come in, good or bad. Last update: 22 December 2026 (prices to 21 December).
+
+## First month finished: no book made money
+
+The first 22-session paper tests ended on 17 December 2026.
+
+| Book | Result after costs | Nifty 50, same dates (17 Nov – 17 Dec) | Status |
+|---|---|---|---|
+| C2 (5 long + 5 short, same day; main book) | **−0.99 % (−Rs 989)**; 92 of 180 trades won; Rs 785 before costs, Rs 1,775 of costs; 18 of 22 sessions scored | +1.46 % (C2 is market-neutral: its target is above zero) | Final |
+| B (5 long, hold 5 sessions; test book) | −1.39 % at the 17 Dec close | +1.46 % | No new trades; last positions close by 23 Dec |
+| Weekly top 10 (test book) | −0.88 % at the 17 Dec close | +1.46 % | No new trades; last positions close on 22 Dec |
+| Long/short test book (E219), still running | −1.90 % (25 Nov – 21 Dec) | +0.84 % | Ends 24 Dec |
+
+Not scored in C2 (order file written after the open): 17 Nov, 1 Dec, 10 Dec, 15 Dec.
+Reading: C2 made a small profit before costs, and costs were more than twice that. One month is too short to prove or disprove the
+ranking, but it gives no support for a trading-profit claim. Nifty figures are price changes without dividends.
 
 ## Update 16 Dec 2026: not yet profitable
 

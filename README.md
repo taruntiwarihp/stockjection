@@ -26,8 +26,8 @@ it ranks above Microsoft Qlib's DoubleEnsemble, a standard LightGBM, nine pretra
 TimesFM-3, Moirai-2, Kronos and others) and the classic public factors.
 
 > **Live so far: not yet profitable.** The leaderboard above is research (Jan 2024 – Sep 2025). In live paper trading since
-> 18 Nov 2026 the main book is slightly negative after costs (−0.25 % over 17 scored sessions to 16 Dec 2026), and a long-only
-> test book trails the Nifty 50 (−1.9 % vs +1.5 %). No claim of trading profit is made until the live record supports it.
+> 18 Nov 2026 the main book finished its first month at −0.99 % after costs (18 scored sessions to 17 Dec 2026), and a long-only
+> test book trailed the Nifty 50 (−1.4 % vs +1.5 %). No claim of trading profit is made until the live record supports it.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/leaderboard_dark.png">
@@ -104,7 +104,7 @@ Live results matter more than any backtest, so they are published as they come, 
 
 | Since | What | Result so far |
 |---|---|---|
-| 18 Nov 2026 | Paper trading, 5 longs + 5 shorts a day, Rs 1 lakh, real prices and costs | **−0.25 % (−Rs 252) after 17 scored sessions (to 16 Dec)**: not yet profitable and well below the backtest (+0.346 % a day). 88 of 170 trades won; costs Rs 1,676. 4 sessions not scored (orders written after the open) |
+| 18 Nov 2026 | Paper trading, 5 longs + 5 shorts a day, Rs 1 lakh, real prices and costs | **−0.99 % (−Rs 989) after 18 scored sessions; test ended 17 Dec**: not profitable and well below the backtest (+0.346 % a day). 92 of 180 trades won; costs Rs 1,775. 4 sessions not scored (orders written after the open) |
 | 20 Nov 2026 | Shadow test of the next version against the live model | 6 scored days: candidates within +0.004 IC of the live model, too close to call; at least 10 are needed |
 
 ## Forecast proof: fingerprinted before the open, checkable later
@@ -125,7 +125,7 @@ evaluated on the same rows and rules, it goes on the board, including if it beat
 - [x] Open leaderboard against Qlib, LightGBM, foundation models and public factors
 - [x] Paper trading with real prices and costs
 - [ ] 10 scored shadow days, then the decision on the next version (December 2026)
-- [ ] First month of live paper trading reviewed (late December 2026)
+- [x] First month of live paper trading reviewed (December 2026): not profitable after costs
 - [ ] First forecast files revealed and verifiable (late December 2026)
 - [ ] New data types in research
 
