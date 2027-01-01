@@ -1,7 +1,7 @@
 date,created_at_ist,sha256,rows,committed_here,revealed,note
 2026-11-25,2026-11-25T20:39:57+05:30,63ef9cbd130f694cdee0da06965cacbc251882421f1035f088ca2d56aea1d38d,3993,2026-11-25T19:03:23+05:30,revealed/2026-11-25.parquet,"committed_here shows when the publish job started, not when this row was written (fixed 2 Dec 2026); git commit time 2026-11-25 20:49:19 IST"
 2026-11-26,2026-11-26T22:05:45+05:30,7a233fb5501baa9bddf4197ef5e8e4a54aa56507bc664b7213c9f1426b9f0a19,3993,2026-11-26T19:03:22+05:30,revealed/2026-11-26.parquet,"committed_here shows when the publish job started, not when this row was written (fixed 2 Dec 2026); git commit time 2026-11-26 22:22:31 IST"
-2026-11-27,2026-11-27T22:17:00+05:30,143a31bdb642fae449e588b4fc03d408d9d03a725f1065ed3ab142165e4f4586,3984,2026-11-27T19:02:13+05:30,,"committed_here shows when the publish job started, not when this row was written (fixed 2 Dec 2026); git commit time 2026-11-27 22:32:42 IST"
+2026-11-27,2026-11-27T22:17:00+05:30,143a31bdb642fae449e588b4fc03d408d9d03a725f1065ed3ab142165e4f4586,3984,2026-11-27T19:02:13+05:30,revealed/2026-11-27.parquet,"committed_here shows when the publish job started, not when this row was written (fixed 2 Dec 2026); git commit time 2026-11-27 22:32:42 IST"
 2026-11-30,2026-11-30T22:41:58+05:30,e5b23f54b6b0386d5d3c1d4bdf29d64281a586ad3389eb265e1f9a48897444de,3993,2026-11-30T19:03:22+05:30,,"committed_here shows when the publish job started, not when this row was written (fixed 2 Dec 2026); git commit time 2026-11-30 22:56:55 IST"
 2026-12-01,2026-12-01T20:46:55+05:30,87022ce502bf21dd2d30246653914370855f3a234a3ffdcb2cbdae198abf0766,3984,2026-12-01T19:44:50+05:30,,"committed_here shows when the publish job started, not when this row was written (fixed 2 Dec 2026); git commit time 2026-12-01 21:06:51 IST"
 2026-12-02,2026-12-03T00:41:23+05:30,5f52c6239148903ac96330d6f7508d67f70b56e951979fafd4ee6e6c19b7aece,3990,2026-12-03T15:14:20+05:30,,
@@ -25,3 +25,4 @@ date,created_at_ist,sha256,rows,committed_here,revealed,note
 2026-12-29,2026-12-29T20:54:39+05:30,adb73c0a2d049441ac6adeeb8943f857de32efb5ed5ef54d75d9c21ba9b268a2,3903,2026-12-29T21:14:23+05:30,,
 2026-12-30,2026-12-30T21:35:45+05:30,fd9bb29a9515dd37552363824b9a1ed515402a9a7b76a29c38baa208c5f4724d,3900,2026-12-30T21:58:26+05:30,,
 2026-12-31,2026-12-31T22:12:02+05:30,029eec1e3742ec5b2c4230c3e5b32b0b0340aaccc1cadedaa20f66aba31adf29,3888,2026-12-31T22:39:12+05:30,,
+2027-01-01,2027-01-01T22:30:52+05:30,f997f8e864b4214902c42ced7e8a6bb01e816e5d7f5f78f170f7f9f3673a57c8,3885,2027-01-01T22:58:23+05:30,,
